@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="18dp"
+    android:background="@drawable/widget_background">
+
+    <!-- Encabezado -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📘 LexiWidget"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#5E4BB6" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="↻"
+            android:textSize="22sp"
+            android:textColor="#5E4BB6" />
+    </LinearLayout>
+
+    <!-- Palabra principal -->
+    <TextView
+        android:id="@+id/widgetVerb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="run"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="18dp"
+        android:textColor="#111827" />
+
+    <!-- Traducción -->
+    <TextView
+        android:id="@+id/widgetTranslation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="correr"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:textColor="#6D5BD0" />
+
+    <!-- Tipo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="VERBO"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="4dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="6dp"
+        android:textColor="#4C3BAA"
+        android:background="@drawable/widget_chip_background" />
+
+    <!-- Ejemplo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/widget_card_background">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ejemplo:"
+            android:textSize="13sp"
+            android:textColor="#6D5BD0" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="I run every morning."
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#111827" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Yo corro todas las mañanas."
+            android:textSize="13sp"
+            android:textColor="#6B7280" />
+    </LinearLayout>
+
+    <!-- Consejo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/widget_tip_background">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💡"
+            android:textSize="20sp"
+            android:layout_marginEnd="8dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Usa “run” para acciones de movimiento rápido o ejercicio."
+            android:textSize="13sp"
+            android:textColor="#92400E" />
+    </LinearLayout>
+
+    <!-- Parte inferior -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginTop="14dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="⭐ Marcar como aprendida"
+            android:textSize="13sp"
+            android:textColor="#374151" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Siguiente ›"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="8dp"
+            android:textColor="#5E4BB6"
+            android:background="@drawable/widget_button_background" />
+    </LinearLayout>
+
+    <!-- Progreso -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="5 / 15"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="5dp"
+        android:textColor="#5E4BB6"
+        android:background="@drawable/widget_chip_background" />
+
+</LinearLayout>
